@@ -1,5 +1,5 @@
-# Данные качаются скриптами из scripts/ — в репозиторий не коммитим
 data/
+learning/
 
 # Python
 __pycache__/
