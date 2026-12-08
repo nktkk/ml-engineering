@@ -20,6 +20,10 @@ dependencies = [
     "jupyter==1.1.1",
     "ipykernel==6.29.5",
     "nbformat==5.10.4",
+    "kagglehub==1.0.3",
+    "seaborn==0.13.2",
+    "lightgbm==4.7.0",
+    "imbalanced_learn==0.14.2",
 ]
 
 [tool.setuptools.packages.find]
